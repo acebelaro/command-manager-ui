@@ -1,0 +1,7 @@
+*.pyc
+*.json
+*.png
+*.ran
+build/*
+dist/*
+.coverage
